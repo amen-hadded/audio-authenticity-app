@@ -56,4 +56,4 @@ flutter test
 cd server && pip install pytest && pytest
 ```
 
-Sign-in, detection and blockchain transactions need outside services and are not covered.
+Sign-in, detection and blockchain transactions need outside services and are not covered. This version, without its keys, has not been run on a phone yet.
