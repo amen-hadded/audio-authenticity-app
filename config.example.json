@@ -1,0 +1,6 @@
+{
+  "SERVER_URL": "http://10.0.2.2:5000",
+  "SEPOLIA_RPC_URL": "https://sepolia.infura.io/v3/YOUR_PROJECT_ID",
+  "WALLET_MNEMONIC": "twelve words of a wallet used only for tests",
+  "CONTRACT_ADDRESS": "0x..."
+}
